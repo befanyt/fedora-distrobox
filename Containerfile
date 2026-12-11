@@ -1,4 +1,4 @@
-FROM quay.io/fedora/fedora-toolbox:43@sha256:f6bb4d8f09d63424284e9fa140fe8303b7900fba988d719ad436e8ac5bc88173
+FROM quay.io/fedora/fedora-toolbox:46@sha256:35d54f6166d4913f1759bb4209637859fcb9f1d2d409589001192b4af6476411
 
 RUN <<EORUN
 set -euxo pipefail
